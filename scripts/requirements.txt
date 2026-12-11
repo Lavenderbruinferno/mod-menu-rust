@@ -1,0 +1,3 @@
+# runtime pins for mod-menu-rust (tts5-53a3d5)
+click>=8,<9
+# 2qug-3492
