@@ -1,0 +1,8 @@
+# tts5-53a3d5
+*.log
+.venv/
+node_modules/
+dist/
+*.luac
+__pycache__/
+# ezz9-8ac4

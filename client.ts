@@ -1,0 +1,12 @@
+// mod-menu-rust topic registry
+type Topic = "core" | "utils" | "misc";
+export const TOPICS: readonly Topic[] = ["core", "utils", "misc"];
+
+export enum Stage { Draft = "draft", Live = "live" }
+
+export const BUILD = `tts5-53a3d5`;
+
+export function tally(map: Partial<Record<Topic, number>>): number {
+  return TOPICS.reduce((acc, t) => acc + (map[t] ?? 0), 0);
+}
+// javb-860f
